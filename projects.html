@@ -43,7 +43,7 @@ redirect_from:
 
 <h3 id="ouroai">ouroAI: Multi-Agent CRM Automation Platform</h3>
 
-<p><strong>Problem</strong></p>
+<p><strong>Problem:</strong></p>
 <p>Real-estate and sales teams need intelligent automation that can:</p>
 <ul>
   <li>Handle SMS, email, WhatsApp, and AI voice outreach</li>
@@ -52,7 +52,7 @@ redirect_from:
   <li>Sync with CRM systems</li>
 </ul>
 
-<p><strong>Architecture</strong></p>
+<p><strong>Architecture:</strong></p>
 <p>A Gemini orchestrator routes work to four specialized tool-calling agents:</p>
 
 <div style="border: 1px solid #ddd; padding: 20px; margin: 20px 0; font-family: monospace; font-size: 0.9em; background: #fafafa;">
@@ -90,7 +90,7 @@ redirect_from:
 
 <p><strong>Retrieval:</strong> Hybrid Gemini embeddings + BM25 over CRM contacts and per-account knowledge bases synced to voice agents.</p>
 
-<p><strong>Evaluation</strong></p>
+<p><strong>Evaluation:</strong></p>
 <p>Replaced a hand-written 3-call prompt chain with a DSPy ChainOfThought pipeline:</p>
 <ul>
   <li><strong>Three decisions:</strong> channel choice, escalation, reply generation</li>
@@ -99,7 +99,7 @@ redirect_from:
 </ul>
 <p><em>Why this matters:</em> Measurable, repeatable quality instead of prompt guesswork. The DSPy-optimized pipeline produces consistent results that can be tracked, debugged, and improved—unlike manually tuned prompts that drift over time.</p>
 
-<p><strong>Results and Engineering</strong></p>
+<p><strong>Results and Engineering:</strong></p>
 <ul>
   <li><strong>Scale:</strong> 238 commits, 28+ pull requests</li>
   <li><strong>Stack:</strong> React, TypeScript, FastAPI, Supabase (Postgres + pgvector, Auth, RLS multi-tenancy), Docker, Railway</li>
@@ -108,10 +108,10 @@ redirect_from:
 
 <h3 id="voice-scheduler">AI Voice Call Scheduler with ElevenLabs & Twilio</h3>
 
-<p><strong>Problem</strong></p>
+<p><strong>Problem:</strong></p>
 <p>Businesses need intelligent voice agents that can handle inbound and outbound calls, schedule appointments, handle voicemails, and sync with CRMs—without human intervention for routine calls.</p>
 
-<p><strong>Architecture</strong></p>
+<p><strong>Architecture:</strong></p>
 <p>Inbound and outbound voice agents on ElevenLabs Conversational AI communicate over Twilio phone numbers. When the agent needs to perform actions—schedule an appointment, book into a CRM, or handle a voicemail—it invokes server tools that trigger signature-verified webhooks to a FastAPI backend.</p>
 
 <div style="border: 1px solid #ddd; padding: 20px; margin: 20px 0; font-family: monospace; font-size: 0.9em; background: #fafafa;">
@@ -165,7 +165,7 @@ redirect_from:
 
 <p><strong>Why signature verification matters:</strong> Server tools receive webhook requests from the public internet. Without cryptographic verification, a malicious actor could forge requests to create appointments or modify CRM data. ElevenLabs signs each webhook payload with a secret; the FastAPI handler verifies the signature before processing, ensuring only authentic agent-invoked actions are executed.</p>
 
-<p><strong>Post-Call Analysis</strong></p>
+<p><strong>Post-Call Analysis:</strong></p>
 <p>After each call completes, Gemini processes the full transcript to extract:</p>
 <ul>
   <li><strong>Summary:</strong> Key points discussed</li>
@@ -175,13 +175,13 @@ redirect_from:
 </ul>
 <p>This structured analysis enables automated follow-up workflows, quality monitoring, and CRM enrichment without manual review of every call.</p>
 
-<p><strong>Integration with ouroAI</strong></p>
+<p><strong>Integration with ouroAI:</strong></p>
 <p>This voice agent architecture integrates with ouroAI's multi-channel automation platform. Per-account knowledge bases are synced to the voice agents so they can reference account-specific context during calls. The ouroAI orchestrator's outreach agent can initiate outbound voice calls as one of its channels, and escalates to humans when the voice agent encounters scenarios requiring manual intervention.</p>
 
-<p><strong>Related Product</strong></p>
+<p><strong>Related Product:</strong></p>
 <p>RealEstateISA (<a href="https://realestateisa.ai">realestateisa.ai</a>) is a production application built on ouroAI that includes this voice agent architecture, a Gemini-powered sales call grader, and integrations with Follow Up Boss and GoHighLevel CRM systems.</p>
 
-<p><strong>Results and Engineering</strong></p>
+<p><strong>Results and Engineering:</strong></p>
 <ul>
   <li><strong>Stack:</strong> ElevenLabs Conversational AI (server tools), Twilio (phone numbers), FastAPI (webhook endpoints), Gemini (transcript analysis), cryptographic signature verification</li>
   <li><strong>CRM Integration:</strong> Follow Up Boss</li>
