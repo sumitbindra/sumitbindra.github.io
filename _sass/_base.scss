@@ -152,7 +152,7 @@ figcaption {
   padding: .5rem;
   text-align: center;
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none;
   &:hover,
   &:focus {
     background: lighten($brand-color, 2.5%);
