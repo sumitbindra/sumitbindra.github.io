@@ -8,6 +8,13 @@
     text-indent: 0;
   }
 
+  // Override the narrow max-width constraint to use full card width
+  // .post > * has max-width: 36rem which makes the list too narrow
+  > p,
+  > .post-list {
+    max-width: 48rem;
+  }
+
   // Let post list use full width of content card
   .post-list {
     // Remove the extra indent/margin that narrows the post list
