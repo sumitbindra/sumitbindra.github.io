@@ -1,0 +1,32 @@
+// Blog index page layout improvements
+// Scoped to .post.blog-page to only affect /blog/
+
+.post.blog-page {
+  // Make the Series line left-aligned instead of justified
+  p {
+    text-align: left;
+    text-indent: 0;
+  }
+
+  // Let post list use full width of content card
+  .post-list {
+    // Remove the extra indent/margin that narrows the post list
+    .post-link__heading {
+      margin-right: 0;
+    }
+
+    // Stack title and date vertically instead of side-by-side
+    // This prevents titles from wrapping excessively
+    .post-link {
+      @media (min-width: $on-tablet) {
+        flex-direction: column;
+        align-items: flex-start;
+        
+        .post-date {
+          margin-left: 0;
+          padding-top: 0.25em;
+        }
+      }
+    }
+  }
+}
