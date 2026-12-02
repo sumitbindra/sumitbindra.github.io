@@ -8,22 +8,28 @@
     text-indent: 0;
   }
 
-  // Override the narrow max-width constraint to use full card width
-  // .post > * has max-width: 36rem which makes the list too narrow
-  > p,
-  > .post-list {
+  // Expand .post-content wrapper to use wider content area
+  // .post > * has max-width: 36rem, increase to 48rem like projects-page
+  .post-content {
     max-width: 48rem;
   }
 
-  // Let post list use full width of content card
+  // Let post list use full width by removing margins and list indents
   .post-list {
-    // Remove the extra indent/margin that narrows the post list
+    margin-left: 0;
+    margin-right: 0;
+    
+    li {
+      margin-left: 0;
+      margin-right: 0;
+    }
+    
+    // Remove the extra right margin that was for the floating date
     .post-link__heading {
       margin-right: 0;
     }
 
     // Stack title and date vertically instead of side-by-side
-    // This prevents titles from wrapping excessively
     .post-link {
       @media (min-width: $on-tablet) {
         flex-direction: column;
