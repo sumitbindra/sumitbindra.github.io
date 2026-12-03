@@ -31,6 +31,8 @@ The home page includes a "Selected Work" section highlighting five key project a
 
 The home page also includes a "How I Build AI Systems" section highlighting reliability practices used when shipping LLM and agent systems:
 
+- **Multi-agent orchestration:** In ouroAI, a Gemini orchestrator (Google ADK) routes work to four tool-calling sub-agents (query, outreach, sync, reporting) that run SMS, email, WhatsApp and AI voice campaigns through Twilio, Resend and ElevenLabs, with escalation to humans and CRM sync. In BrickNova AI, a Google ADK + Gemini 2.5 Flash orchestrator routes to specialist agents that use tool calling for unit search, building comparison, ROI and cost-to-own.
+
 - **Evals over guesswork:** In ouroAI, replaced a hand-written 3-call prompt chain with a DSPy ChainOfThought pipeline optimized with BootstrapFewShot on 89 labelled conversations, reaching 88.9% on a held-out validation set, backed by an LLM eval suite and side-by-side comparison runner.
 
 - **LLM-judged eval harness:** For CICA document extraction (Pydantic/JSON-schema structured outputs), built an eval harness measuring extraction accuracy and discrepancy detection.
