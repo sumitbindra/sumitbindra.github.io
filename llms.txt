@@ -27,6 +27,7 @@ The home page includes a "Selected Work" section highlighting:
 - **MCP Server for Model Outputs:** MCP server with 8 tools that lets LLM clients query travel-model outputs using DuckDB SQL—trip, person, household and zone tables in Parquet plus OMX skim matrices; packaged in Docker
 
 The home page also includes a "How I Build AI Systems" section highlighting reliability practices:
+- **Multi-agent orchestration:** In ouroAI, a Gemini orchestrator (Google ADK) routes work to four tool-calling sub-agents (query, outreach, sync, reporting) that run SMS, email, WhatsApp and AI voice campaigns through Twilio, Resend and ElevenLabs, with escalation to humans and CRM sync. In BrickNova AI, a Google ADK + Gemini 2.5 Flash orchestrator routes to specialist agents that use tool calling for unit search, building comparison, ROI and cost-to-own.
 - **Evals over guesswork:** In ouroAI, replaced hand-written 3-call prompt chain with DSPy ChainOfThought pipeline optimized with BootstrapFewShot on 89 labelled conversations, reaching 88.9% on held-out validation set, backed by LLM eval suite and side-by-side comparison runner
 - **LLM-judged eval harness:** For CICA document extraction, built eval harness using Pydantic/JSON-schema structured outputs measuring extraction accuracy and discrepancy detection
 - **Tool integrations:** Built travel-mcp-server, an MCP server with 8 tools that lets LLM clients query travel-model outputs with DuckDB SQL; for ElevenLabs voice agents, use server tools that call signature-verified FastAPI webhooks
