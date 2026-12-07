@@ -140,3 +140,24 @@
   text-decoration: none;
   text-transform: uppercase;
 }
+
+.post code.highlighter-rouge {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.post pre {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.post .highlight {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.post table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
