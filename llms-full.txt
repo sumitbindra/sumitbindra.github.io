@@ -84,10 +84,12 @@ Partnered with YC founders to translate early ideas into working products, turni
 - Replaced a 3-call prompt chain with a DSPy ChainOfThought pipeline (channel choice, escalation, reply generation), optimized with BootstrapFewShot on 89 labeled conversations to 88.9% accuracy on a held-out validation set
 - Implemented hybrid retrieval (Gemini embeddings + BM25) over CRM contacts and per-account knowledge bases synced to voice agents
 - Stack: React/TypeScript, FastAPI, Supabase (Postgres, Auth, RLS multi-tenancy), Docker on Railway, 50+ pytest files plus Vitest and Playwright E2E tests
+- Read the write-up: https://sumitbindra.com/2026/11/05/looking-back-dspy-prompt-chain.html
 
 **AI Voice Call Scheduler** — Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio numbers; signature-verified FastAPI webhooks handle scheduling, voicemail auto-reschedule, and CRM booking via server tools; Gemini analyzes each transcript for summary, sentiment, action items, and reschedule intent
 
 **CICA (Construction/Insurance Document AI)** — Structured extraction from bid forms, specs, and proposals using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing; flags financial, schedule, scope, and legal discrepancies with an LLM-judged eval harness
+- Read the write-up: https://sumitbindra.com/2026/10/26/looking-back-structured-extraction-pydantic-cica.html
 
 **BrickNova AI** — Conversational real-estate investment assistant for Miami condos; Google ADK + Gemini orchestrator routes to specialist agents using tool calling for unit search, building comparison, ROI, and cost-to-own calculations; Next.js 15/TypeScript, FastAPI, Supabase, Railway
 
@@ -96,6 +98,7 @@ Partnered with YC founders to translate early ideas into working products, turni
 **AI × Transportation**
 
 **travel-mcp-server** — Model Context Protocol server with 8 tools that lets LLM clients query travel-model outputs (Parquet tables, OMX skims) with DuckDB SQL, pull trip statistics and skims, and generate charts; packaged in Docker
+- Read the write-up: https://sumitbindra.com/2026/10/29/looking-back-mcp-server-travel-model-outputs.html
 
 **LLM-Driven Four-Step Travel Demand Model** — Trip generation, distribution, and mode choice answered by an LLM decision engine instead of estimated coefficients; validated on the Sioux Falls region against ACS, LODES, NHTS, and traffic counts and compared with a conventional gravity/MNL model; reproducible experiments with hash-keyed request cache, cost guard with dry-run, and placebo-controlled prompt-framing tests
 
@@ -160,6 +163,8 @@ Selected AI and data modeling projects demonstrating end-to-end system design, i
 
 **Stack:** React, TypeScript, FastAPI, Supabase (Postgres with pgvector, Auth, RLS multi-tenancy), Docker, Railway. 238 commits, 28+ PRs, 50+ pytest files plus Vitest and Playwright E2E tests.
 
+Read the write-up: https://sumitbindra.com/2026/11/05/looking-back-dspy-prompt-chain.html
+
 #### AI Voice Call Scheduler with ElevenLabs & Twilio
 
 **Problem:** Businesses need intelligent voice agents that can handle inbound and outbound calls, schedule appointments, handle voicemails, and sync with CRMs—without human intervention for routine calls.
@@ -184,6 +189,8 @@ Signature verification ensures only authentic agent-invoked actions are executed
 **What I Built:** Structured extraction pipeline using OpenAI/Gemini with Pydantic/JSON-schema validation, LlamaIndex RAG, Azure Document Intelligence, and Reducto parsing. Built an LLM-judged evaluation harness to measure extraction accuracy and discrepancy detection across document types.
 
 **Stack:** OpenAI, Gemini, Pydantic, LlamaIndex, Azure Document Intelligence, Reducto, LLM-based eval framework.
+
+Read the write-up: https://sumitbindra.com/2026/10/26/looking-back-structured-extraction-pydantic-cica.html
 
 #### BrickNova AI: Real Estate Investment Assistant
 **Problem:** Real estate investors need to quickly compare Miami (Brickell) condo units, understand ROI projections, and calculate total cost-to-own across multiple buildings.
@@ -214,6 +221,8 @@ Signature verification ensures only authentic agent-invoked actions are executed
 **What I Built:** Model Context Protocol (MCP) server with 8 tools that let LLM clients query travel model outputs using DuckDB SQL, pull trip statistics and skims, and generate charts. Packaged in Docker for easy deployment.
 
 **Stack:** Python, MCP, DuckDB, Parquet, OMX, Docker.
+
+Read the write-up: https://sumitbindra.com/2026/10/29/looking-back-mcp-server-travel-model-outputs.html
 
 #### GTFS Transit Feed Comparison Tool
 **Problem:** Transit agencies need to identify changes between GTFS feed versions (routes, stops, trips, service patterns) for model updates and service planning.
