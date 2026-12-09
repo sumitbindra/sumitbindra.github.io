@@ -20,11 +20,11 @@ I take AI and data projects from a business problem to something people actually
 ## Home Page
 
 The home page includes a "Selected Work" section highlighting:
-- **Document Intelligence (CICA):** Structured extraction from construction documents using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing; flags discrepancies with LLM-judged eval harness
-- **Multi-Agent CRM Automation (ouroAI):** Gemini orchestrator routing work to four tool-calling sub-agents across SMS, email, WhatsApp and voice; DSPy pipeline reaching 88.9% accuracy on held-out validation set
+- **Document Intelligence (CICA):** Structured extraction from construction documents using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing; flags discrepancies with LLM-judged eval harness. Read the write-up: https://sumitbindra.com/2026/10/26/looking-back-structured-extraction-pydantic-cica.html
+- **Multi-Agent CRM Automation (ouroAI):** Gemini orchestrator routing work to four tool-calling sub-agents across SMS, email, WhatsApp and voice; DSPy pipeline reaching 88.9% accuracy on held-out validation set. Read the write-up: https://sumitbindra.com/2026/11/05/looking-back-dspy-prompt-chain.html
 - **Voice AI Agents:** Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio with signature-verified FastAPI webhooks for scheduling and CRM booking; Gemini analyzes call transcripts for summary, sentiment, and action items
 - **Transportation Data and Modeling:** Co-developed TransLink's regional travel demand model in Python; built data pipelines in Python and Databricks
-- **MCP Server for Model Outputs:** MCP server with 8 tools that lets LLM clients query travel-model outputs using DuckDB SQL—trip, person, household and zone tables in Parquet plus OMX skim matrices; packaged in Docker
+- **MCP Server for Model Outputs:** MCP server with 8 tools that lets LLM clients query travel-model outputs using DuckDB SQL—trip, person, household and zone tables in Parquet plus OMX skim matrices; packaged in Docker. Read the write-up: https://sumitbindra.com/2026/10/29/looking-back-mcp-server-travel-model-outputs.html
 
 The home page also includes a "How I Build AI Systems" section highlighting reliability practices:
 - **Multi-agent orchestration:** In ouroAI, a Gemini orchestrator (Google ADK) routes work to four tool-calling sub-agents (query, outreach, sync, reporting) that run SMS, email, WhatsApp and AI voice campaigns through Twilio, Resend and ElevenLabs, with escalation to humans and CRM sync. In BrickNova AI, a Google ADK + Gemini 2.5 Flash orchestrator routes to specialist agents that use tool calling for unit search, building comparison, ROI and cost-to-own.
