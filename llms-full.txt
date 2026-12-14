@@ -86,23 +86,34 @@ Partnered with YC founders to translate early ideas into working products, turni
 - Stack: React/TypeScript, FastAPI, Supabase (Postgres, Auth, RLS multi-tenancy), Docker on Railway, 50+ pytest files plus Vitest and Playwright E2E tests
 - Read the write-up: https://sumitbindra.com/2026/11/05/looking-back-dspy-prompt-chain.html
 
-**AI Voice Call Scheduler** — Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio numbers; signature-verified FastAPI webhooks handle scheduling, voicemail auto-reschedule, and CRM booking via server tools; Gemini analyzes each transcript for summary, sentiment, action items, and reschedule intent
+**AI Voice Call Scheduler** — Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio numbers
+- Signature-verified FastAPI webhooks handle scheduling, voicemail auto-reschedule, and CRM booking via server tools
+- Gemini analyzes each transcript for summary, sentiment, action items, and reschedule intent
 
-**CICA (Construction/Insurance Document AI)** — Structured extraction from bid forms, specs, and proposals using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing; flags financial, schedule, scope, and legal discrepancies with an LLM-judged eval harness
+**CICA (Construction/Insurance Document AI)** — Structured extraction from bid forms, specs, and proposals using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing
+- Flags financial, schedule, scope, and legal discrepancies with an LLM-judged eval harness
 - Read the write-up: https://sumitbindra.com/2026/10/26/looking-back-structured-extraction-pydantic-cica.html
 
-**BrickNova AI** — Conversational real-estate investment assistant for Miami condos; Google ADK + Gemini orchestrator routes to specialist agents using tool calling for unit search, building comparison, ROI, and cost-to-own calculations; Next.js 15/TypeScript, FastAPI, Supabase, Railway
+**BrickNova AI** — Conversational real-estate investment assistant for Miami condos
+- Google ADK + Gemini orchestrator routes to specialist agents using tool calling for unit search, building comparison, ROI, and cost-to-own calculations
+- Next.js 15/TypeScript, FastAPI, Supabase, Railway
 
-**Answr** — Conversational survey and interview applications (employee satisfaction, customer feedback, transit-rider research) built on OpenAI Assistants API and LlamaIndex workflows with LLM follow-up probing, analysis dashboards, and WebRTC voice versions; includes a multilingual (English/Spanish) HR project management app built within weeks of the Assistants API's November 2023 launch
+**Answr** — Conversational survey and interview applications (employee satisfaction, customer feedback, transit-rider research) built on OpenAI Assistants API and LlamaIndex workflows with LLM follow-up probing, analysis dashboards, and WebRTC voice versions
+- Includes a multilingual (English/Spanish) HR project management app built within weeks of the Assistants API's November 2023 launch
 
 **AI × Transportation**
 
-**travel-mcp-server** — Model Context Protocol server with 8 tools that lets LLM clients query travel-model outputs (Parquet tables, OMX skims) with DuckDB SQL, pull trip statistics and skims, and generate charts; packaged in Docker
+**travel-mcp-server** — Model Context Protocol server with 8 tools that lets LLM clients query travel-model outputs (Parquet tables, OMX skims) with DuckDB SQL, pull trip statistics and skims, and generate charts
+- Packaged in Docker
 - Read the write-up: https://sumitbindra.com/2026/10/29/looking-back-mcp-server-travel-model-outputs.html
 
-**LLM-Driven Four-Step Travel Demand Model** — Trip generation, distribution, and mode choice answered by an LLM decision engine instead of estimated coefficients; validated on the Sioux Falls region against ACS, LODES, NHTS, and traffic counts and compared with a conventional gravity/MNL model; reproducible experiments with hash-keyed request cache, cost guard with dry-run, and placebo-controlled prompt-framing tests
+**LLM-Driven Four-Step Travel Demand Model** — Trip generation, distribution, and mode choice answered by an LLM decision engine instead of estimated coefficients
+- Validated on the Sioux Falls region against ACS, LODES, NHTS, and traffic counts and compared with a conventional gravity/MNL model
+- Reproducible experiments with hash-keyed request cache, cost guard with dry-run, and placebo-controlled prompt-framing tests
 
-**tdm-platform** — Region-agnostic ActivitySim + AequilibraE closed-loop travel demand platform (Frank-Wolfe user-equilibrium assignment with skim feedback) that builds a model region from open OSM/TIGER data and runs on Modal serverless compute for about $0.07 per scenario
+**tdm-platform** — Region-agnostic ActivitySim + AequilibraE closed-loop travel demand platform (Frank-Wolfe user-equilibrium assignment with skim feedback)
+- Builds a model region from open OSM/TIGER data
+- Runs on Modal serverless compute for about $0.07 per scenario
 
 ### Previous Experience
 
