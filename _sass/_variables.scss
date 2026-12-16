@@ -1,7 +1,7 @@
 $brand-color:         #fede00;
 $highlight:           lighten($brand-color, 35%);
 $text-color:          #0b0404;
-$muted-text-color:    #64644B;
+$muted-text-color:    #3f3f2e; // ~8:1 on #fede00, ~10.7:1 on white (WCAG AAA)
 $font-family:         "EB Garamond", Garamond, "Times New Roman", serif;
 
 $on-bigphone:         375px;
