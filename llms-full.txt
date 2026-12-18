@@ -17,7 +17,7 @@ I take AI and data projects from a business problem to something people actually
 
 ### Home Page
 
-The home page includes a "Selected Work" section highlighting five key project areas:
+The home page includes a "Selected Work" section highlighting six key project areas:
 
 1. **Document Intelligence (CICA):** Structured extraction from construction bid forms, specs and proposals using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing. Flags financial, schedule, scope and legal discrepancies, with an LLM-judged eval harness.
 
@@ -28,6 +28,8 @@ The home page includes a "Selected Work" section highlighting five key project a
 4. **Transportation Data and Modeling:** Co-developed TransLink's regional trip- and activity-based travel demand model in Python; built data pipelines in Python and Databricks for a large household travel survey program.
 
 5. **MCP Server for Model Outputs:** MCP (Model Context Protocol) server with 8 tools that lets LLM clients query travel-model outputs using DuckDB SQL—trip, person, household and zone tables in Parquet plus OMX skim matrices. Packaged in Docker for easy deployment.
+
+6. **LLM-Driven Travel Demand Model:** Four-step travel model where an LLM decision engine handles trip generation, distribution, and mode choice. Validated on Sioux Falls against ACS, LODES, NHTS, and traffic counts versus a 67-coefficient gravity/MNL baseline, with a SQLite request cache, cost guard with dry-run, and placebo-controlled prompt tests.
 
 The home page also includes a "How I Build AI Systems" section highlighting reliability practices used when shipping LLM and agent systems:
 
