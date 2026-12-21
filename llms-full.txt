@@ -23,7 +23,7 @@ The home page includes a "Selected Work" section highlighting six key project ar
 
 2. **Multi-Agent CRM Automation (ouroAI):** A Gemini orchestrator routes work to four tool-calling sub-agents across SMS, email, WhatsApp and voice, with escalation to humans. A DSPy pipeline optimized on 89 labelled conversations reached 88.9% on a held-out validation set, backed by an LLM eval suite.
 
-3. **Voice AI Agents:** Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio, with signature-verified FastAPI webhooks for scheduling and CRM booking.
+3. **AI Voice Call Scheduler:** Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio, with signature-verified FastAPI webhooks for scheduling, voicemail auto-reschedule, and CRM booking via server tools. Gemini analyzes each call transcript for summary, sentiment, action items, and reschedule intent.
 
 4. **Transportation Data and Modeling:** Co-developed TransLink's regional trip- and activity-based travel demand model in Python; built data pipelines in Python and Databricks for a large household travel survey program.
 
