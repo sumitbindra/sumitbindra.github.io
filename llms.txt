@@ -12,10 +12,10 @@ Hands-on applied AI: multi-agent systems with tool calling, RAG pipelines, Eleve
 
 I take AI and data projects from a business problem to something people actually use:
 
-- **Discovery and scoping:** Start with stakeholder discovery and scoping to turn fuzzy requirements into clear specs—partnered with YC founders to translate early ideas into working products
-- **Build fast with working software:** Translate domain problems into working software, building daily with Claude Code, Codex, and Cursor to ship tested, containerized services quickly
-- **Measure before shipping:** Use evals instead of guesswork—a DSPy pipeline optimized on 89 labeled conversations reached 88.9% on held-out validation; LLM-judged eval harness for document extraction; cost guards and dry runs for LLM experiments
-- **Training and adoption:** Stay through implementation, training, and support—8 years working directly with client agency staff at RSG from scoping through implementation, training, and support; at TransLink, run recurring model user group meetings and turn forecasts into clear recommendations for decision-makers
+- **Discovery and scoping:** Work directly with stakeholders to turn fuzzy requirements into clear specs—partnered with YC founders to translate early ideas into working products
+- **Build fast with working software:** Turn domain problems into tested, containerized services, building daily with Claude Code, Codex, and Cursor
+- **Measure before shipping:** Use evals instead of guesswork—a DSPy pipeline optimized on 89 labeled conversations reached 88.9% on held-out validation; an LLM-judged eval harness for document extraction; cost guards and dry runs for LLM experiments
+- **Training and adoption:** Stay beyond handoff—8 years working directly with client agency staff at RSG from scoping through implementation, training, and support; at TransLink, run recurring model user group meetings and turn forecasts into clear recommendations for decision-makers
 
 ## Home Page
 
