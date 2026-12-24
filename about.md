@@ -38,36 +38,36 @@ Building production-grade multi-agent LLM and voice AI applications:
 
 Partnered with YC founders to translate early ideas into working products, turning fuzzy requirements into clear specs and shipped features. Build daily with AI coding agents (Claude Code, Codex, Cursor, Replit Agent) to ship tested, containerized services quickly.
 
-**ouroAI** — Multi-agent CRM automation platform (238 commits, 28+ PRs)
+**[ouroAI](/projects/#ouroai)** — Multi-agent CRM automation platform (238 commits, 28+ PRs)
 - Built a Gemini-orchestrated platform where four specialized tool-calling agents (query, outreach, sync, reporting) run SMS, email, WhatsApp, and AI voice campaigns through Twilio, Resend, and ElevenLabs with AI-generated replies, human escalation, and CRM sync
 - Replaced a 3-call prompt chain with a DSPy ChainOfThought pipeline (channel choice, escalation, reply generation), optimized with BootstrapFewShot on 89 labeled conversations to 88.9% accuracy on a held-out validation set
 - Implemented hybrid retrieval (Gemini embeddings + BM25) over CRM contacts and per-account knowledge bases synced to voice agents
 - Stack: React/TypeScript, FastAPI, Supabase (Postgres, Auth, RLS multi-tenancy), Docker on Railway, 50+ pytest files plus Vitest and Playwright E2E tests
 
-**AI Voice Call Scheduler** — Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio numbers
+**[AI Voice Call Scheduler](/projects/#voice-scheduler)** — Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio numbers
 - Signature-verified FastAPI webhooks handle scheduling, voicemail auto-reschedule, and CRM booking via server tools
 - Gemini analyzes each transcript for summary, sentiment, action items, and reschedule intent
 
-**CICA (Construction/Insurance Document AI)** — Structured extraction from bid forms, specs, and proposals using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing
+**[CICA (Construction/Insurance Document AI)](/projects/#cica)** — Structured extraction from bid forms, specs, and proposals using OpenAI/Gemini with Pydantic/JSON-schema outputs, LlamaIndex RAG, Azure Document Intelligence and Reducto parsing
 - Flags financial, schedule, scope, and legal discrepancies with an LLM-judged eval harness
 
-**BrickNova AI** — Conversational real-estate investment assistant for Miami condos
+**[BrickNova AI](/projects/#bricknova)** — Conversational real-estate investment assistant for Miami condos
 - Google ADK + Gemini orchestrator routes to specialist agents using tool calling for unit search, building comparison, ROI, and cost-to-own calculations
 - Next.js 15/TypeScript, FastAPI, Supabase, Railway
 
-**Answr** — Conversational survey and interview applications (employee satisfaction, customer feedback, transit-rider research) built on OpenAI Assistants API and LlamaIndex workflows with LLM follow-up probing, analysis dashboards, and WebRTC voice versions
+**[Answr](/projects/#answr)** — Conversational survey and interview applications (employee satisfaction, customer feedback, transit-rider research) built on OpenAI Assistants API and LlamaIndex workflows with LLM follow-up probing, analysis dashboards, and WebRTC voice versions
 - Includes a multilingual (English/Spanish) HR project management app built within weeks of the Assistants API's November 2023 launch
 
-**AI × Transportation**
+#### AI × Transportation
 
-**travel-mcp-server** — Model Context Protocol server with 8 tools that lets LLM clients query travel-model outputs (Parquet tables, OMX skims) with DuckDB SQL, pull trip statistics and skims, and generate charts
+**[travel-mcp-server](/projects/#travel-mcp-server)** — Model Context Protocol server with 8 tools that lets LLM clients query travel-model outputs (Parquet tables, OMX skims) with DuckDB SQL, pull trip statistics and skims, and generate charts
 - Packaged in Docker
 
-**LLM-Driven Four-Step Travel Demand Model** — Trip generation, distribution, and mode choice answered by an LLM decision engine instead of estimated coefficients
+**[LLM-Driven Four-Step Travel Demand Model](/projects/#llm-four-step-model)** — Trip generation, distribution, and mode choice answered by an LLM decision engine instead of estimated coefficients
 - Validated on the Sioux Falls region against ACS, LODES, NHTS, and traffic counts and compared with a conventional gravity/MNL model
 - Reproducible experiments with hash-keyed request cache, cost guard with dry-run, and placebo-controlled prompt-framing tests
 
-**tdm-platform** — Region-agnostic ActivitySim + AequilibraE closed-loop travel demand platform (Frank-Wolfe user-equilibrium assignment with skim feedback)
+**[tdm-platform](/projects/#tdm-platform)** — Region-agnostic ActivitySim + AequilibraE closed-loop travel demand platform (Frank-Wolfe user-equilibrium assignment with skim feedback)
 - Builds a model region from open OSM/TIGER data
 - Runs on Modal serverless compute for about $0.07 per scenario
 
