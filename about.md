@@ -43,6 +43,7 @@ Partnered with YC founders to translate early ideas into working products, turni
 - Replaced a 3-call prompt chain with a DSPy ChainOfThought pipeline (channel choice, escalation, reply generation), optimized with BootstrapFewShot on 89 labeled conversations to 88.9% accuracy on a held-out validation set
 - Implemented hybrid retrieval (Gemini embeddings + BM25) over CRM contacts and per-account knowledge bases synced to voice agents
 - Stack: React/TypeScript, FastAPI, Supabase (Postgres, Auth, RLS multi-tenancy), Docker on Railway, 50+ pytest files plus Vitest and Playwright E2E tests
+- Launched RealEstateISA ([realestateisa.ai](https://realestateisa.ai)), a production AI outreach service for real-estate brokers built on ouroAI, with a Gemini-powered sales-call grader and Follow Up Boss and GoHighLevel CRM integrations
 
 **[AI Voice Call Scheduler](/projects/#voice-scheduler)** — Inbound and outbound voice agents on ElevenLabs Conversational AI over Twilio numbers
 - Signature-verified FastAPI webhooks handle scheduling, voicemail auto-reschedule, and CRM booking via server tools
