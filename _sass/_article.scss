@@ -38,6 +38,12 @@
   text-indent: 0;
 }
 
+// Education degrees are already separate <p> blocks; the reset zeroes
+// paragraph margins, so add a gap between the two entries only.
+.post.about-page h2#education + p + p {
+  margin-top: 1.5em;
+}
+
 @media (min-width: 960px) {
   .post.about-page > *,
   .post.projects-page > *,
