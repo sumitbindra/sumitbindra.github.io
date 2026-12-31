@@ -12,7 +12,13 @@
 
 <span class="post-link__excerpt">
   {% if excerpt_size > 140 and excerpt_length > 0 %}
-    {{ excerpt | truncatewords: excerpt_length, '…' }}
+    {% assign truncated = excerpt | truncatewords: excerpt_length, "" | strip %}
+    {% assign last_char = truncated | slice: -1, 1 %}
+    {% if last_char == "," or last_char == ";" or last_char == ":" or last_char == "." or last_char == "!" or last_char == "?" %}
+      {% assign trim_len = truncated | size | minus: 1 %}
+      {% assign truncated = truncated | slice: 0, trim_len %}
+    {% endif %}
+    {{ truncated }}…
   {% else %}
     {{ excerpt }}
   {% endif %}
