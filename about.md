@@ -16,7 +16,7 @@ I'm an applied AI engineer who builds production-grade multi-agent LLM and voice
 I take AI and data projects from a business problem to something people actually use:
 
 - **Discovery and scoping:** Work directly with stakeholders to turn fuzzy requirements into clear specs—partnered with YC founders to translate early ideas into working products
-- **Build fast with working software:** Turn domain problems into tested, containerized services, building daily with Claude Code, Codex, and Cursor
+- **Build fast with working software:** Turn domain problems into tested, containerized services, building daily with Claude Code, Codex, Cursor, and Replit Agent
 - **Measure before shipping:** Use evals instead of guesswork—a DSPy pipeline optimized on 89 labeled conversations reached 88.9% on held-out validation; an LLM-judged eval harness for document extraction; cost guards and dry runs for LLM experiments
 - **Training and adoption:** Stay beyond handoff—8 years working directly with client agency staff at RSG from scoping through implementation, training, and support; at TransLink, run recurring model user group meetings and turn forecasts into clear recommendations for decision-makers
 
@@ -35,8 +35,6 @@ I take AI and data projects from a business problem to something people actually
 **Applied AI Engineer** | January&nbsp;2021&nbsp;–&nbsp;Present
 
 Building production-grade multi-agent LLM and voice AI applications:
-
-Partnered with YC founders to translate early ideas into working products, turning fuzzy requirements into clear specs and shipped features. Build daily with AI coding agents (Claude Code, Codex, Cursor, Replit Agent) to ship tested, containerized services quickly.
 
 **[ouroAI](/projects/#ouroai)** — Multi-agent CRM automation platform (238 commits, 28+ PRs)
 - Built a Gemini-orchestrated platform where four specialized tool-calling agents (query, outreach, sync, reporting) run SMS, email, WhatsApp, and AI voice campaigns through Twilio, Resend, and ElevenLabs with AI-generated replies, human escalation, and CRM sync

@@ -44,6 +44,12 @@
   margin-top: 1.5em;
 }
 
+// First Independent AI project follows a zero-margin intro <p>; later
+// projects inherit space from the preceding list's margin (1.5em).
+.post.about-page h3#independent-ai-application-development + p + p + p {
+  margin-top: 1.5em;
+}
+
 @media (min-width: 960px) {
   .post.about-page > *,
   .post.projects-page > *,
